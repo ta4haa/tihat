@@ -6,9 +6,9 @@
 
 **سريع · آمن · عربي 🇮🇶**
 
-[![النسخة](https://img.shields.io/github/v/release/ta4haa/tihat?label=%D8%A2%D8%AE%D8%B1%20%D9%86%D8%B3%D8%AE%D8%A9&color=7C5CFF&style=flat-square)](https://github.com/ta4haa/tihat/releases/latest)
-[![التحميلات](https://img.shields.io/github/downloads/ta4haa/tihat/total?label=%D8%A7%D9%84%D8%AA%D8%AD%D9%85%D9%8A%D9%84%D8%A7%D8%AA&color=3DDC84&style=flat-square)](https://github.com/ta4haa/tihat/releases)
-[![الموقع](https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-tihat.com.de-7C5CFF?style=flat-square)](https://tihat.com.de)
+[![النسخة](https://img.shields.io/github/v/release/ta4haa/tihat?label=Release&color=7C5CFF&style=flat-square)](https://github.com/ta4haa/tihat/releases/latest)
+[![التحميلات](https://img.shields.io/github/downloads/ta4haa/tihat/total?label=Downloads&color=3DDC84&style=flat-square)](https://github.com/ta4haa/tihat/releases)
+[![الموقع](https://img.shields.io/badge/Website-tihat.com.de-7C5CFF?style=flat-square)](https://tihat.com.de)
 
 <img src="assets/banner.svg" width="100%" alt="Tihat">
 
@@ -23,7 +23,7 @@
 ### النسخة الأصلية (Android)
 فيها كل المميزات، وتصلك التحديثات داخل التطبيق.
 
-<a href="https://github.com/ta4haa/tihat/releases/latest/download/tihat.apk"><img src="https://img.shields.io/badge/%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" height="52" alt="تحميل Android"></a>
+<a href="https://github.com/ta4haa/tihat/releases/latest/download/tihat.apk"><img src="https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" height="52" alt="تحميل Android"></a>
 
 <sub>للهواتف القديمة: <a href="https://github.com/ta4haa/tihat/releases/latest/download/tihat-arm.apk">tihat-arm.apk</a> · أصغر حجماً للهواتف الحديثة: <a href="https://github.com/ta4haa/tihat/releases/latest/download/tihat-arm64.apk">tihat-arm64.apk</a></sub>
 
@@ -31,12 +31,12 @@
 
 ### المتاجر والمنصات
 
-<img src="https://img.shields.io/badge/Google%20Play-%D9%82%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B1%D9%81%D8%B9-414141?style=for-the-badge&logo=googleplay&logoColor=white" height="44" alt="Google Play">
-<img src="https://img.shields.io/badge/App%20Store-%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" height="44" alt="App Store">
+<img src="https://img.shields.io/badge/Google%20Play-Coming%20soon-414141?style=for-the-badge&logo=googleplay&logoColor=white" height="44" alt="Google Play">
+<img src="https://img.shields.io/badge/App%20Store-This%20week-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" height="44" alt="App Store">
 <br>
-<img src="https://img.shields.io/badge/Windows-%D9%82%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B1%D9%81%D8%B9-0078D4?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8+PHJlY3QgeD0iMTIuNSIgeT0iMiIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48cmVjdCB4PSIyIiB5PSIxMi41IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjkuNSIvPjxyZWN0IHg9IjEyLjUiIHk9IjEyLjUiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8+PC9zdmc+" height="44" alt="Windows">
-<img src="https://img.shields.io/badge/macOS-%D9%82%D8%B1%D9%8A%D8%A8%D8%A7%D9%8B-000000?style=for-the-badge&logo=apple&logoColor=white" height="44" alt="macOS">
-<img src="https://img.shields.io/badge/Linux-%D9%82%D8%B1%D9%8A%D8%A8%D8%A7%D9%8B-E95420?style=for-the-badge&logo=linux&logoColor=white" height="44" alt="Linux">
+<img src="https://img.shields.io/badge/Windows-Coming%20soon-0078D4?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8+PHJlY3QgeD0iMTIuNSIgeT0iMiIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48cmVjdCB4PSIyIiB5PSIxMi41IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjkuNSIvPjxyZWN0IHg9IjEyLjUiIHk9IjEyLjUiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8+PC9zdmc+" height="44" alt="Windows">
+<img src="https://img.shields.io/badge/macOS-Soon-000000?style=for-the-badge&logo=apple&logoColor=white" height="44" alt="macOS">
+<img src="https://img.shields.io/badge/Linux-Soon-E95420?style=for-the-badge&logo=linux&logoColor=white" height="44" alt="Linux">
 
 </div>
 
@@ -137,4 +137,3 @@
 </div>
 
 </div>
-
